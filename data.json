@@ -2,7 +2,7 @@
   {
     "latitude": -34.572645,
     "longitude": -58.487265,
-    "description": "Es una de las sombras más agresivas, pero la persona que lo hizo no parece haber entendido lo que pretenden la mayoría de sus congéneres. Por lo muy expuesta que está, lo inhumanamente grande que es y lo mucho que indica un movimiento imposible, esta sombra no puede asustar ni al más aterrado de los perseguidos.",
+    "description": "Era una de las sombras más agresivas, pero la persona que la hizo no parece haber entendido lo que pretenden la mayoría de sus congéneres. Por lo muy expuesta que está, lo inhumanamente grande que es y lo mucho que indica un movimiento imposible, esta sombra no puede asustar ni al más aterrado de los perseguidos.",
     "images": [
       {
         "epoch": 1728233880,
@@ -21,6 +21,11 @@
         "url": "https://drive.google.com/thumbnail?id=1DBP5p4MJi3nOhz57zq954ylL7GB36T85&sz=w1000",
         "src": "Google Street View",
         "srcUrl": "https://www.google.com.ar/maps/@-34.5725742,-58.4873457,3a,37.5y,130.53h,79.69t/data=!3m8!1e1!3m6!1scLAa30b-hJPG2ZldE10rmw!2e0!5s20230101T000000!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D10.305647615334124%26panoid%3DcLAa30b-hJPG2ZldE10rmw%26yaw%3D130.5273050979284!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI1MDYwNC4wIKXMDSoASAFQAw%3D%3D"
+      },
+      {
+        "epoch": 1794161650,
+        "url": "https://drive.google.com/thumbnail?id=1k-RNubQrJpMxl4LeBZHGJTgBV5rCWmkN&sz=w1000",
+        "src": "Propia"
       }
     ]
   },
@@ -358,6 +363,31 @@
         "url": "https://drive.google.com/thumbnail?id=1xPYO_cRO5R33a6dPMeG43Ik7AmnvPz85&sz=w1000",
         "src": "Google Street View",
         "srcUrl": "https://www.google.com/maps/@-34.6137837,-58.4170913,26a,30y,155.46h,85.29t/data=!3m8!1e1!3m6!1sddd2JiCvJHEQK4zT4WcRIA!2e0!5s20230601T000000!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D4.709635202415853%26panoid%3Dddd2JiCvJHEQK4zT4WcRIA%26yaw%3D155.45690643740056!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D"
+      }
+    ]
+  },
+  {
+    "latitude": -34.582899,
+    "longitude": -58.470403,
+    "description": "Una sombra mediocre pero una sombra al fin. No está mal ubicada, podría asustar a un perseguido nocturno que esté caminando medio pegado a la pared. Está ahí desde hace años, por lo que le pasé caminando por al lado sin verla muchas veces. La ví por primera vez yendo caminando a C Art Media para ver a Godspeed.",
+    "images": [
+      {
+        "epoch": 1795296392,
+        "url": "https://drive.google.com/thumbnail?id=1gzRY6ceU8psR_oYTxamMoyBvK6on5bGX&sz=w1000",
+        "src": "Propia",
+        "thumbnailOffset": 0
+      },
+      {
+        "epoch": 1480561200,
+        "url": "https://drive.google.com/thumbnail?id=1pFfBjT5KJ1oLLELjDP0EY4i8A_YgLRAa&sz=w1000",
+        "src": "Google Street View",
+        "srcUrl": "https://www.google.com/maps/@-34.5827917,-58.4705635,3a,15y,134.61h,86.81t/data=!3m8!1e1!3m6!1sufQr8TrXBje1gSR2Z1sjHw!2e0!5s20161201T000000!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D3.194088697679774%26panoid%3DufQr8TrXBje1gSR2Z1sjHw%26yaw%3D134.61065183325093!7i13312!8i6656?entry=ttu"
+      },
+      {
+        "epoch": 1714532400,
+        "url": "https://drive.google.com/thumbnail?id=1RiV32x3MKi95dNkG6Aw7MgQ-3ZzvJibm&sz=w1000",
+        "src": "Google Street View",
+        "srcUrl": "https://www.google.com/maps/@-34.5827046,-58.4705276,3a,15y,154.36h,87.56t/data=!3m8!1e1!3m6!1smn6Hxwn9O7k9ZXa7bmGmRg!2e0!5s20240501T000000!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D2.4385790507372747%26panoid%3Dmn6Hxwn9O7k9ZXa7bmGmRg%26yaw%3D154.3579811491652!7i16384!8i8192?entry=ttu"
       }
     ]
   }
